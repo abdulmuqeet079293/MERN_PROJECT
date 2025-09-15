@@ -1,0 +1,14 @@
+# Python/FastAPI backend
+/backend/venv/
+_pycache_/
+*.pyc
+
+# Node.js/React frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
