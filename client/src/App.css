@@ -1,0 +1,512 @@
+/* --- Color Variables for the Dark Theme --- */
+:root {
+  --background: #1a1a1d;
+  --primary-surface: #2d2d30;
+  --secondary-surface: #4e4e50;
+  --primary-text: #e1e1e1;
+  --secondary-text: #959595;
+  --accent-color: #00f5c3;
+  --error-color: #c3073f;
+  --border-radius: 8px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background);
+  color: var(--primary-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary-surface);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* General Styles */
+main {
+  padding: 20px;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+h1,
+h2 {
+  color: var(--accent-color);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  background-color: var(--accent-color);
+  color: var(--background);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+/* --- App Header --- */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background-color: var(--primary-surface);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.header-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.header-logo-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.header-logo-text {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--accent-color);
+}
+
+.app-header nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: var(--primary-text);
+  font-weight: 500;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  background-color: var(--accent-color);
+  color: var(--background);
+  padding: 10px 18px;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+}
+
+.logout-btn {
+  background: none;
+  border: 2px solid var(--error-color);
+  color: var(--error-color);
+  padding: 8px 16px;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* --- Login & Signup Page --- */
+.login-split-page {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.login-branding {
+  flex: 1;
+  background-color: var(--primary-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.login-logo-large {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 245, 195, 0.2);
+}
+
+.branding-title {
+  font-size: 2.5rem;
+  margin: 1rem 0 0.5rem 0;
+}
+
+.branding-tagline {
+  font-size: 1.2rem;
+  color: var(--secondary-text);
+}
+
+.login-form-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-container {
+  max-width: 420px;
+  width: 100%;
+  padding: 40px;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.login-form, .signup-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.login-input, .signup-form input, .signup-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--secondary-surface);
+  background-color: var(--primary-surface);
+  color: var(--primary-text);
+  border-radius: var(--border-radius);
+  box-sizing: border-box;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.divider-line {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--secondary-text);
+  margin: 0 0 15px 0;
+}
+
+.divider-line::before,
+.divider-line::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid var(--secondary-surface);
+}
+
+.divider-line span {
+  padding: 0 10px;
+}
+
+.login-btn, .signup-form button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: var(--accent-color);
+  color: var(--background);
+}
+
+.login-btn {
+  margin-top: 15px;
+}
+
+.auth-switch {
+  margin-top: 20px;
+  color: var(--secondary-text);
+}
+
+.auth-switch span {
+  color: var(--accent-color);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* --- Home Page --- */
+.home-container {
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.category-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.category-card-title-link {
+  text-decoration: none;
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+.category-card-title-link h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.card {
+  width: 450px;
+  height: 350px;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+  color: white;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+}
+
+/* --- Menu Pages --- */
+.menu-section {
+  background: var(--primary-surface);
+  padding: 30px;
+  margin-bottom: 40px;
+  border-radius: var(--border-radius);
+}
+
+.menu-section h2 {
+  text-align: left;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--accent-color);
+  display: inline-block;
+}
+
+.menu-items-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.menu-item {
+  background: var(--secondary-surface);
+  border-radius: var(--border-radius);
+  text-align: center;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.menu-item-details {
+  padding: 15px;
+  flex-grow: 1;
+  background: var(--primary-surface);
+}
+
+.menu-item-details h4 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+  color: var(--primary-text);
+}
+
+.price-range {
+  margin: 10px 0;
+  color: var(--secondary-text);
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.restaurant-select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: var(--border-radius);
+  background: var(--secondary-surface);
+  color: var(--primary-text);
+  border: 1px solid var(--secondary-surface);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.menu-item button {
+  background-color: var(--accent-color);
+  color: var(--background);
+  font-weight: 600;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* --- Cart Page Styles --- */
+.cart-page { max-width: 900px; }
+.empty-cart { text-align: center; padding: 50px 0; }
+
+.cart-items-list { display: flex; flex-direction: column; gap: 15px; }
+.cart-item {
+  display: flex;
+  align-items: center;
+  background: var(--primary-surface);
+  padding: 15px;
+  border-radius: var(--border-radius);
+}
+.cart-item-image { width: 80px; height: 80px; object-fit: cover; border-radius: var(--border-radius); margin-right: 15px; }
+.cart-item-details { flex-grow: 1; }
+.cart-item-details h4 { margin: 0 0 5px 0; }
+.cart-item-restaurant { font-size: 0.9rem; color: var(--secondary-text); margin: 0; }
+.cart-item-actions { display: flex; align-items: center; gap: 10px; margin: 0 20px; }
+.cart-item-actions button { background: var(--secondary-surface); color: var(--primary-text); border: none; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; display: grid; place-items: center; }
+.cart-item-price { font-weight: 600; width: 80px; text-align: right; }
+.cart-item-remove { background: none; border: none; color: var(--error-color); font-size: 1.2rem; cursor: pointer; margin-left: 20px; }
+.cart-summary { margin-top: 30px; padding: 20px; background: var(--primary-surface); border-radius: var(--border-radius); }
+.cart-total { display: flex; justify-content: space-between; font-size: 1.5rem; margin-bottom: 20px; }
+.buy-now-btn { width: 100%; padding: 15px; font-size: 1.2rem; font-weight: 600; background-color: var(--accent-color); color: var(--background); border: none; border-radius: var(--border-radius); cursor: pointer; }
+
+/* --- Checkout Page Styles --- */
+.checkout-page {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 700px;
+  margin: auto;
+}
+.order-summary, .payment-options {
+  background: var(--primary-surface);
+  padding: 30px;
+  border-radius: var(--border-radius);
+}
+.cart-items-list-checkout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.cart-item-checkout {
+  display: flex;
+  justify-content: space-between;
+  color: var(--secondary-text);
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--secondary-surface);
+}
+.cart-total-checkout {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+.payment-buttons {
+  display: flex;
+  gap: 20px;
+}
+.payment-btn {
+  flex: 1;
+  padding: 20px;
+  font-size: 1.2rem;
+  border-radius: var(--border-radius);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--background);
+}
+.upi-btn { background-color: #5cb85c; }
+.cod-btn { background-color: #f0ad4e; }
+
+/* --- Payment Modal (Pop-up) --- */
+.payment-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+.payment-modal {
+  background: var(--primary-surface);
+  padding: 40px;
+  border-radius: var(--border-radius);
+  text-align: center;
+}
+.payment-modal h3 {
+  margin-top: 0;
+}
+.payment-modal .btn-primary {
+  margin-top: 20px;
+}
+
+/* --- Confirmation Page & Animation --- */
+.confirmation-page {
+  text-align: center;
+  padding-top: 10vh;
+}
+.confirmation-animation {
+  margin-bottom: 30px;
+}
+.checkmark-icon {
+  font-size: 100px;
+  color: var(--accent-color);
+  animation: checkmark-pop 0.5s ease-in-out;
+}
+
+@keyframes checkmark-pop {
+  0% { transform: scale(0); opacity: 0; }
+  70% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@media (max-width: 768px) {
+  .login-split-page { flex-direction: column; }
+  .login-branding { display: none; }
+  .auth-container { margin-top: 5vh; }
+}
+
